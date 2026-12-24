@@ -2,7 +2,7 @@
 
 # 🐂 ToroDeck: launcher para Android TV y Google TV
 
-**Tu tele, con 12 mundos distintos. Y tu celular, el control.**
+**Tu tele, con 20 mundos distintos. Y tu celular, el control.**
 
 Una pantalla de inicio sin anuncios, sin cuentas y sin versión de pago, con control remoto desde el celular.
 
@@ -12,7 +12,7 @@ Pesa menos de 200 KB · Android 8 o más nuevo · [Todas las versiones](../../re
 
 </div>
 
-*ToroDeck is an **ad-free launcher for Android TV and Google TV**: a custom home screen with 12 completely different
+*ToroDeck is an **ad-free launcher for Android TV and Google TV**: a custom home screen with 20 completely different
 designs, and your phone's browser as the TV remote. No root, no accounts, nothing locked behind a payment. It speaks 10
 languages, English included. [Read it in English](#in-english).*
 
@@ -20,14 +20,16 @@ languages, English included. [Read it in English](#in-english).*
 
 ## Qué hace
 
-- **12 diseños de verdad diferentes**, no el mismo con otro color: Parrilla, Cine, Mosaico, Televisor, Arcade, Neón 80,
-  Hacker, Infierno, Glaciar, Periódico, Tablero y Cómic.
+- **20 diseños de verdad diferentes**, no el mismo con otro color:
+  - **Minimalistas**: Escritorio, Cristal, Cero y Nórdico.
+  - **Con personalidad**: Parrilla, Cine, Mosaico, Televisor, Arcade, Neón 80, Hacker, Infierno, Glaciar, Periódico,
+    Tablero, Cómic, PC 95, Metro, Aeropuerto y Consola.
 - **11 efectos animados**: chispas, fuego, hielo, nieve, lluvia, hiperespacio, Matrix, rejilla ochentera, marcianitos,
   película vieja y tele de tubo. O ninguno.
 - **Destacados de tus apps**: al pasar por Netflix o Prime Video, la tele muestra lo que recomiendan, con su portada.
   Cada diseño lo enseña a su manera. Funciona con las apps que lo publican en Android TV; muchas no lo hacen.
 - **Los logos de siempre**: cada app conserva su icono y su imagen originales.
-- **13 letras**, cuatro de ellas dibujadas para ToroDeck: Carreras, Neón, Píxel y Digital.
+- **14 letras**, cuatro de ellas dibujadas para ToroDeck: Carreras, Neón, Píxel y Digital.
 - **Todo se combina**: diseño, efecto, letra, color y fondo (el del diseño o tu foto). Cada diseño recuerda sus cambios
   y se queda puesto hasta que elijas otro, aunque se vaya la luz.
 - **El celular es el control**: flechas, panel táctil, volumen, abrir apps y personalizar, desde el navegador. No hay que
@@ -153,8 +155,9 @@ panel, **Control > Instalar el receptor** abre la página de uno gratuito en su 
 
 **ToroDeck** is a lightweight, ad-free **Android TV launcher** (it also runs on **Google TV**), under 200 KB.
 
-- **12 home screen designs** that are really different: racing grid, cinema, tiles, retro TV, arcade, synthwave, terminal,
-  fire, ice, newspaper, dashboard and comic. Mix them with 11 animated effects, 13 fonts, any colour and your own photo.
+- **20 home screen designs** that are really different. Minimal: desktop, glass, pure black and Nordic. With character:
+  racing grid, cinema, tiles, retro TV, arcade, synthwave, terminal, fire, ice, newspaper, dashboard, comic, 90s PC, metro
+  map, airport board and console. Mix them with 11 animated effects, 14 fonts, any colour and your own photo.
 - **Phone remote control** from the browser, on iPhone or Android, with nothing to install: arrows, touchpad, volume, HDMI
   inputs, power, sleep timer and one-tap modes.
 - **App highlights**: move over Netflix or Prime Video and see what they recommend. Only for apps that publish it.
