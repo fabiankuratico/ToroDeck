@@ -8,7 +8,7 @@ Una pantalla de inicio sin anuncios, sin cuentas y sin versión de pago, con con
 
 ### [⬇️ Descargar ToroDeck](../../releases/latest/download/torodeck.apk)
 
-Pesa menos de 200 KB · Android 8 o más nuevo · [Todas las versiones](../../releases)
+Pesa 1,4 MB · Android 8 o más nuevo · [Todas las versiones](../../releases)
 
 </div>
 
@@ -24,8 +24,11 @@ languages, English included. [Read it in English](#in-english).*
   - **Minimalistas**: Escritorio, Cristal, Cero y Nórdico.
   - **Con personalidad**: Parrilla, Cine, Mosaico, Televisor, Arcade, Neón 80, Hacker, Infierno, Glaciar, Periódico,
     Tablero, Cómic, PC 95, Metro, Aeropuerto y Consola.
-- **11 efectos animados**: chispas, fuego, hielo, nieve, lluvia, hiperespacio, Matrix, rejilla ochentera, marcianitos,
-  película vieja y tele de tubo. O ninguno.
+- **Un fondo propio en cada diseño**: una moto en la Parrilla, código en Hacker, un volcán en Infierno, una pista de
+  noche en Aeropuerto. No hace falta que pongas una foto, pero puedes.
+- **23 efectos que salen al navegar**, alrededor de la app que eliges: humo de llanta, llamas, trocitos de hielo,
+  burbujas, tinta, un tren de metro, confeti y más. Los que pueden llenar la pantalla también se dejan fijos. O ninguno.
+- **Sonidos por diseño**, al moverte y al abrir una app. Se apagan desde el celular.
 - **Destacados de tus apps**: al pasar por Netflix o Prime Video, la tele muestra lo que recomiendan, con su portada.
   Cada diseño lo enseña a su manera. Funciona con las apps que lo publican en Android TV; muchas no lo hacen.
 - **Los logos de siempre**: cada app conserva su icono y su imagen originales.
@@ -127,9 +130,9 @@ Android no deja que una app pulse números, canales, menú ni botones de colores
 
 Las teles suelen tener poca memoria y un chip lento, así que:
 
-- Cada fondo se dibuja una vez y queda como una sola imagen.
+- Cada fondo es una sola imagen, y solo se carga la del diseño puesto.
 - El fuego se calcula en una cuadrícula de 160 × 64 y la GPU lo estira. Los demás efectos son unas pocas líneas o figuras.
-- Los efectos paran del todo al abrir una app, van a 30 cuadros por segundo como mucho y bajan solos si la tele no da abasto.
+- Los efectos duran un instante y paran del todo al abrir una app, van a 30 cuadros por segundo como mucho y bajan solos si la tele no da abasto.
 
 ## Estado
 
@@ -153,11 +156,12 @@ panel, **Control > Instalar el receptor** abre la página de uno gratuito en su 
 
 ## In English
 
-**ToroDeck** is a lightweight, ad-free **Android TV launcher** (it also runs on **Google TV**), under 200 KB.
+**ToroDeck** is a lightweight, ad-free **Android TV launcher** (it also runs on **Google TV**), only 1.4 MB.
 
 - **20 home screen designs** that are really different. Minimal: desktop, glass, pure black and Nordic. With character:
   racing grid, cinema, tiles, retro TV, arcade, synthwave, terminal, fire, ice, newspaper, dashboard, comic, 90s PC, metro
-  map, airport board and console. Mix them with 11 animated effects, 14 fonts, any colour and your own photo.
+  map, airport board and console. Each has its own background picture, focus effect and sounds. Mix them with 23 effects,
+  14 fonts, any colour and your own photo.
 - **Phone remote control** from the browser, on iPhone or Android, with nothing to install: arrows, touchpad, volume, HDMI
   inputs, power, sleep timer and one-tap modes.
 - **App highlights**: move over Netflix or Prime Video and see what they recommend. Only for apps that publish it.
@@ -172,6 +176,9 @@ choose ToroDeck. Free to use, not open source: see the [licence](LICENSE).
 
 ToroDeck es gratis para usar en tus teles. **No es de código abierto**: no se permite modificarlo, venderlo ni publicarlo
 con otro nombre. Para recomendarlo, comparte el enlace de esta página. Los detalles están en la [licencia](LICENSE).
+
+La foto de la moto del diseño Parrilla es de Filip Fischer, en [Unsplash](https://unsplash.com). Los demás fondos y todos los
+sonidos se crearon para ToroDeck.
 
 Los nombres e iconos de las apps que aparecen en las capturas pertenecen a sus dueños; ToroDeck no está relacionado con
 ellos.
